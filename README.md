@@ -23,7 +23,7 @@ this is for Axo1679
 
 ### Requirements
 
-- .NET 8 SDK (for building and running from source). <!-- if Axo1679 does put the source -->
+- .NET 10 SDK (for building and running from source). <!-- if Axo1679 does put the source -->
 - Windows for audio playback. Visuals also work on macOS and Linux.
 
 ### Run from Source
